@@ -19,4 +19,5 @@ Spring Boot multi-module microservices backend for the **Laundry Management & Ad
 ## Database Schema
 
 - Full PostgreSQL DDL for all 27 tables, constraints, indexes, and foreign keys is available in [`schema.sql`](./schema.sql).
+- Visual Entity-Relationship Diagram (Mermaid ERD + constraint summary) is available in [`database_erd.md`](./database_erd.md).
 
