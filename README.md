@@ -15,3 +15,8 @@ Spring Boot multi-module microservices backend for the **Laundry Management & Ad
 | `payment-service` | `8086` | Payments ledger and branch expenses / P&L analytics |
 | `notification-service` | `8087` | Customer notification templates and logs |
 | `common-library` | — | Shared DTOs, exceptions, security utilities, and enums |
+
+## Database Schema
+
+- Full PostgreSQL DDL for all 27 tables, constraints, indexes, and foreign keys is available in [`schema.sql`](./schema.sql).
+
