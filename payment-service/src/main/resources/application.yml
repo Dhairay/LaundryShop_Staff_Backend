@@ -1,0 +1,26 @@
+server:
+  port: 8086
+
+spring:
+  application:
+    name: payment-service
+  datasource:
+    url: ${SPRING_DATASOURCE_URL:jdbc:postgresql://localhost:5432/laundry_db}
+    username: ${SPRING_DATASOURCE_USERNAME:postgres}
+    password: ${SPRING_DATASOURCE_PASSWORD:postgres}
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: false
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+
+payment:
+  gateway:
+    provider: ${PAYMENT_GATEWAY_PROVIDER:RAZORPAY}
+    razorpay:
+      key-id: ${RAZORPAY_KEY_ID:rzp_test_placeholderKey}
+      key-secret: ${RAZORPAY_KEY_SECRET:placeholderSecretKey123}
+      webhook-secret: ${RAZORPAY_WEBHOOK_SECRET:webhookSecretSignature321}

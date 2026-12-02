@@ -1,0 +1,11 @@
+rootProject.name = 'laundry-platform-backend'
+
+include 'common-library'
+include 'api-gateway'
+include 'auth-service'
+include 'customer-service'
+include 'catalog-service'
+include 'order-service'
+include 'delivery-service'
+include 'payment-service'
+include 'notification-service'

@@ -1,0 +1,25 @@
+# Gradle & Build outputs
+.gradle/
+build/
+**/build/
+out/
+target/
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+*.war
+*.ear
+
+# IDE & OS
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Logs & Environment
+*.log
+.env
+.env.*
+hs_err_pid*
